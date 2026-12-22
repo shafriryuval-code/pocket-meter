@@ -10,6 +10,9 @@ A virtual taxi meter in your phone's browser. It detects the city you're in, loa
 
 > Fares are estimates. The cab's own meter is the legal fare.
 
+## Download
+**[⬇ pocket-meter.zip](https://github.com/shafriryuval-code/pocket-meter/raw/main/download/pocket-meter.zip)** (about 180 KB). It contains the app (`index.html`), this README and the source files.
+
 ## Use it
 
 **Online:** https://pocket-meter.pages.dev
